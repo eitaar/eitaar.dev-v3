@@ -1,5 +1,5 @@
 {
-	"name": "eitaar-dev",
+	"name": "eitaar-dev-v3",
 	"compatibility_date": "2025-10-30", // Update to the day you deploy
 	"assets": {
 		"directory": "./dist",
